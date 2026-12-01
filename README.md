@@ -1959,7 +1959,7 @@
   <a href="https://www.linkedin.com/in/jacksongreick/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://portfolio.assistentecyber.com/" target="_blank">
+  <a href="https://portfolio.greick.dev/" target="_blank">
     <img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=linux-terminal&logoColor=00ff7f" alt="Portfólio"/>
   </a>
 </div>
