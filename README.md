@@ -17,19 +17,32 @@
   <code>Threat Intel</code>&nbsp;·&nbsp;<code>Automação</code>&nbsp;·&nbsp;<code>Red Team</code>
 </p>
 
----
-
-
 <div align="center">
 
   <kbd> &nbsp; 🟢 &nbsp; <b>ABERTO A OPORTUNIDADES</b> &nbsp; </kbd>
   <br/><br/>
-  <code>DevSecOps</code> &nbsp;·&nbsp; <code>AI Security</code> &nbsp;·&nbsp; <code>Threat Intel</code> &nbsp;·&nbsp; <code>Security Engineering</code>
+  <a href="https://www.linkedin.com/in/jacksongreick/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
   <br/>
   <sub><i>Remoto · pt-BR / en-US</i></sub>
 
 </div>
+
+---
+
+### [+] PROJETOS EM DESTAQUE
+
+[![ThreatDeflect](https://img.shields.io/badge/ThreatDeflect-2980B9?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/DevGreick/ThreatDeflect)
+> Engine de threat intel que automatiza correlação de IOCs em VirusTotal, Shodan, AbuseIPDB, URLHaus e MalwareBazaar. **Python** com core em **Rust** (PyO3, crates.io). 100% offline com IA local via Ollama.
+
+[![VulnHunter](https://img.shields.io/badge/VulnHunter-8E44AD?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/DevGreick/VulnHunter)
+> Scanner offline de CVEs para pipelines CI/CD. Sem dependência de API externa. Bases NVD e OSV, output SARIF compatível com GitHub Code Scanning. Pensado para ambientes air-gapped.
+
+[![awesome-llm-security](https://img.shields.io/badge/awesome--llm--security-E67E22?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/DevGreick/awesome-llm-security)
+> Curadoria pública de tools e recursos para segurança de aplicações LLM, agentes e infraestrutura de IA (OWASP LLM, adversarial ML, guardrails, red teaming de IA).
+
+[![Portfólio Interativo](https://img.shields.io/badge/Portfólio_Interativo-1ABC9C?style=for-the-badge&logo=linux&logoColor=white&labelColor=0D1117)](https://portfolio.greick.dev/)
+> Portfólio no formato de sistema operacional com terminal web, comandos interativos, easter eggs e assistente com RAG 100% local.
 
 ---
 
@@ -1874,9 +1887,10 @@
 
   <!-- CVE-LIST:END -->
 
----
+### [+] FEED DE INTEL: ÚLTIMOS POSTS 👇 (clique para abrir)
 
-### [+] FEED DE INTEL: ÚLTIMOS POSTS
+<details>
+<summary><strong>Últimas notícias de segurança</strong></summary>
 
 > Fonte: feeds públicos de segurança
 
@@ -1888,23 +1902,10 @@
 - [Critical vBulletin flaw lets attackers run commands without logging in](https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/)
 <!-- BLOG-POST-LIST:END -->
 
----
-
-### [+] PROJETOS EM DESTAQUE
-
-[![ThreatDeflect](https://img.shields.io/badge/ThreatDeflect-2980B9?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/DevGreick/ThreatDeflect)
-> Engine de threat intel que automatiza correlação de IOCs em VirusTotal, Shodan, AbuseIPDB, URLHaus e MalwareBazaar. **Python** com core em **Rust** (PyO3, crates.io). 100% offline com IA local via Ollama.
-
-[![VulnHunter](https://img.shields.io/badge/VulnHunter-8E44AD?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/DevGreick/VulnHunter)
-> Scanner offline de CVEs para pipelines CI/CD. Sem dependência de API externa. Bases NVD e OSV, output SARIF compatível com GitHub Code Scanning. Pensado para ambientes air-gapped.
-
-[![awesome-llm-security](https://img.shields.io/badge/awesome--llm--security-E67E22?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/DevGreick/awesome-llm-security)
-> Curadoria pública de tools e recursos para segurança de aplicações LLM, agentes e infraestrutura de IA (OWASP LLM, adversarial ML, guardrails, red teaming de IA).
-
-[![Portfólio Interativo](https://img.shields.io/badge/Portfólio_Interativo-1ABC9C?style=for-the-badge&logo=linux&logoColor=white&labelColor=0D1117)](https://portfolio.greick.dev/)
-> Portfólio no formato de sistema operacional com terminal web, comandos interativos, easter eggs e assistente com RAG 100% local.
+</details>
 
 ---
+
 ### [+] ARSENAL
 
 <div align="center">
