@@ -1909,31 +1909,16 @@
 ### [+] ARSENAL
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <br/>
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/LM%20Studio-4A90E2?style=for-the-badge&logoColor=white" alt="LM Studio" />
-  <img src="https://img.shields.io/badge/llama.cpp-FF6B6B?style=for-the-badge&logoColor=white" alt="llama.cpp" />
-  <img src="https://img.shields.io/badge/RAG-9B59B6?style=for-the-badge&logoColor=white" alt="RAG" />
-  <img src="https://img.shields.io/badge/SARIF-2980B9?style=for-the-badge&logoColor=white" alt="SARIF" />
-  <br/>
   <img src="https://img.shields.io/badge/Fortigate-EF2D56?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortigate" />
   <img src="https://img.shields.io/badge/Palo%20Alto-0086D1?style=for-the-badge&logo=paloaltonetworks&logoColor=white" alt="Palo Alto" />
   <img src="https://img.shields.io/badge/Cisco%20ASA-1BA0E1?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco ASA" />
   <img src="https://img.shields.io/badge/Checkpoint-CC0000?style=for-the-badge&logoColor=white" alt="Checkpoint" />
   <img src="https://img.shields.io/badge/WAF%20F5-FF3B30?style=for-the-badge&logo=f5&logoColor=white" alt="F5 WAF" />
   <br/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP" />
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-CC0000?style=for-the-badge&logoColor=white" alt="MITRE ATT&CK" />
-  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP" />
-  <br/>
-  <img src="https://img.shields.io/badge/Nmap-3c9735?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
 </div>
 
 ---
